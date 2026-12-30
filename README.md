@@ -13,7 +13,7 @@ This repository contains my daily Python Practice, research preparation, and fut
  - Deep Learning
  - CyberSecurity
  - Edge IoT
- - Hybrid Quantum-Classical Computing
+ - Quantum-inspired Computing
  - Research Experiments
 
 **##Goal**
